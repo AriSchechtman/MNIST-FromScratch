@@ -1,0 +1,2 @@
+# MNIST-FromScratch
+I wanted to start learning machine learning so I wanted to create an MNIST handwritten number predictor from scratch meaning no ML framework like Tensorflow or Pytorch and no Claude (I hope my terrible looking code is proof of that lol) :(
