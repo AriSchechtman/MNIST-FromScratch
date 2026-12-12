@@ -78,7 +78,7 @@ class Network:
         for i in reversed(range(num_layers)):
             # a[i] is input to layer i
             # a[0] is input data
-            dL_dw[i] = delta @ a[i].T                       # (out x batch) @ (batch x in). out x in
+            dL_dw[i] = delta @ a[i].T   # (out x batch) @ (batch x in). out x in
             dL_db[i] = np.sum(delta, axis=1, keepdims=True)  # sum over the batch. out x 1
 
             if i > 0:
